@@ -87988,5 +87988,12 @@
     "author": "Youjula",
     "description": "Capture ideas on a timeline, connect notes and files across boards, and turn selected cards into a Markdown draft with sources. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "youjula/youjula-workbench"
+  },
+  {
+    "id": "bases-dataview-migrator",
+    "name": "Bases Dataview Migrator",
+    "author": "Void Vera",
+    "description": "Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.",
+    "repo": "void-vera/bases-dataview-migrator"
   }
 ]
